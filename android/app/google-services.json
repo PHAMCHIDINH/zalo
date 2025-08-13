@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "667472544235",
+    "project_id": "zalo-c8188",
+    "storage_bucket": "zalo-c8188.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:667472544235:android:1070dea6d137d6e11e19ae",
+        "android_client_info": {
+          "package_name": "com.example.zalo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCd8XarqkMtrJKCW3mchbaAX01aJBHqyOk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
